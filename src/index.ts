@@ -214,7 +214,7 @@ server.registerTool(
       "Read Zillow home details by listing URL, ZPID, or street address, or list homes by 5 digit ZIP code. Returns one flat row per home with price, Zestimate, beds, baths, area, status, and the listing agent shown on MLS listings. Blocked and missing homes are free rows. Costs 0.006 USD per home page read, 0.002 USD per ZIP code search row, plus 0.007 USD per run start.",
     annotations: {
       title: "Read Zillow listing details",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
