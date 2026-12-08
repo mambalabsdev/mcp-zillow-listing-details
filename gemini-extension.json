@@ -1,0 +1,25 @@
+{
+  "name": "mcp-zillow-listing-details",
+  "version": "1.0.3",
+  "description": "MCP server for Zillow Listing Details. Zillow home details by URL, ZPID, address, or ZIP code. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-zillow-listing-details": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-zillow-listing-details"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
