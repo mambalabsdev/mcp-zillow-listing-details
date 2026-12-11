@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Zillow Listing Details actor on Apify. Read Zil
 
 ## What it does
 
-Give Zillow home URLs, ZPIDs, street addresses, or ZIP codes. You get one flat row per home with price, Zestimate, facts, and status, plus description and the listing agent shown on MLS listings when the home page is read.
+Give Zillow home URLs, ZPIDs, street addresses, or ZIP codes. You get one flat row per home with price, Zestimate, facts, status, price cut count, last cut and date, and a days on market band, plus description and the listing agent shown on MLS listings when the home page is read.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
